@@ -1,3 +1,4 @@
 ands_test
+ands_parser_tests
 *.o
 *.out
